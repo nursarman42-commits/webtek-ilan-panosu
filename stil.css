@@ -1,0 +1,41 @@
+:root {
+  --ton: 8; /* öğrenci numaramın son 3 hanesi: 008 */
+  --ana: hsl(var(--ton) 60% 35%);
+  --ana-acik: hsl(var(--ton) 60% 95%);
+  --metin: #222;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--metin);
+}
+
+header {
+  padding: 1rem;
+  background: var(--ana-acik);
+}
+
+main,
+footer {
+  padding: 1rem;
+}
+
+h1,
+h2 {
+  color: var(--ana);
+}
+
+a {
+  color: var(--ana);
+}
+
+button {
+  background: var(--ana);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
